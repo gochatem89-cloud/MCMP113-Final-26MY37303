@@ -1,0 +1,11 @@
+{
+  "id": "P02",
+  "date": "2026-12-18",
+  "tool": "Gemini",
+  "purpose": "Add TESTING.md checklist and plan remaining commits across multiple days",
+  "prompt_summary": "Created a structured manual test checklist covering invalid input, deposits, withdrawals, submenu queries, and simple interest calculation.",
+  "files_affected": [
+    "TESTING.md",
+    "prompts/P02.json"
+  ]
+}
