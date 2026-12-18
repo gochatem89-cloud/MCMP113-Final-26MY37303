@@ -1,0 +1,13 @@
+{
+  "id": "P01",
+  "date": "2026-12-18",
+  "tool": "Gemini",
+  "purpose": "Scaffold .NET 11 console project, configure .gitignore and Final.csproj, and implement Mini Bank Account menu, submenu, and helper methods",
+  "prompt_summary": "Guided step-by-step setup of MCMP113-Final-26MY37303 in Windows Command Prompt, .NET 11 configuration, C# implementation of Program.cs, and README.md documentation.",
+  "files_affected": [
+    ".gitignore",
+    "Final.csproj",
+    "Program.cs",
+    "README.md"
+  ]
+}
