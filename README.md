@@ -23,3 +23,18 @@ A console-based Mini Bank Account application in C# that tracks a running accoun
    ```bash
    git clone [https://github.com/gochatem89-cloud/MCMP113-Final-26MY37303.git](https://github.com/gochatem89-cloud/MCMP113-Final-26MY37303.git)
    cd MCMP113-Final-26MY37303
+## Sample Console Run
+```text
+===== MINI BANK ACCOUNT =====
+1) Deposit Money
+2) Withdraw Money
+3) Check Balance
+4) Transaction History (submenu)
+5) Interest Calculator
+0) Exit
+Your choice: 1
+
+--- Deposit Money ---
+Enter deposit amount: 250.50
+Deposited: 250.50
+New balance: 250.50
