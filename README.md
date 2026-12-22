@@ -21,7 +21,7 @@ A console-based Mini Bank Account application in C# that tracks a running accoun
 ## How to Build and Run
 1. Clone or pull the repository:
    ```bash
-   git clone [https://github.com/gochatem89-cloud/MCMP113-Final-26MY37303.git](https://github.com/gochatem89-cloud/MCMP113-Final-26MY37303.git)
+   git clone https://github.com/gochatem89-cloud/MCMP113-Final-26MY37303.git
    cd MCMP113-Final-26MY37303
 ## Sample Console Run
 ```text
