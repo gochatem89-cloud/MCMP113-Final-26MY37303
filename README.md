@@ -2,7 +2,7 @@
 
 **Student:** Goch Atem Dau Deng (`26MY37303`)  
 **Course:** MCMP113 Introduction to Basic Algorithms and Programming (2026–2027 Fall)  
-**Target Framework:** .NET 11 (`net11.0`)
+**Target Framework:** .NET 11 (`net11.0`) *Submitted:* January 2027
 
 ## Overview
 A console-based Mini Bank Account application in C# that tracks a running account balance, records deposits and withdrawals in a fixed-size array (`double[100]`), provides a transaction-history submenu, calculates simple interest, and validates user input.
